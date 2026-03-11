@@ -1,11 +1,11 @@
 {
-  "name": "telegram-mcp-server",
+  "name": "@iflow-mcp/dlhellme-telegram-mcp-server",
   "version": "0.3.0",
   "description": "MCP server for scraping Telegram public channels and groups",
   "main": "dist/index.js",
   "type": "module",
   "bin": {
-    "telegram-mcp-server": "./dist/index.js"
+    "iflow-mcp-dlhellme-telegram-mcp-server": "./dist/index.js"
   },
   "scripts": {
     "build": "tsc",
